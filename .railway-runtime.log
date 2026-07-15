@@ -1,0 +1,9 @@
+
+> gamebuddy-web@0.1.0 start:railway
+> node scripts/start-railway.mjs
+
+Bootstrapped SQLite database at C:\Users\LI JIASEN\Desktop\gamebuddy\gamebuddy-web\.railway-runtime\dev.db
+▲ Next.js 16.2.1
+- Local:         http://localhost:3010
+- Network:       http://0.0.0.0:3010
+✓ Ready in 245ms
